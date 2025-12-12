@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Admin Login Navigation</title>
+</head>
+<body>
+    <h2>Admin Login Navigation Test</h2>
+    
+    <h3>1. Test Customer Login (should go to home page)</h3>
+    <button onclick="testCustomerLogin()">Simulate Customer Login</button>
+    
+    <h3>2. Test Admin Login (should go to admin page)</h3>
+    <button onclick="testAdminLogin()">Simulate Admin Login</button>
+    
+    <h3>3. Clear Storage</h3>
+    <button onclick="clearStorage()">Clear localStorage</button>
+    
+    <div id="result"></div>
+
+    <script>
+        function testCustomerLogin() {
+            // Simulate customer user data
+            const customerUser = {
+                _id: "customer123",
+                name: "Customer User",
+                email: "customer@test.com",
+                role: "customer"
+            };
+            
+            localStorage.setItem('user', JSON.stringify(customerUser));
+            localStorage.setItem('accessToken', 'fake-customer-token');
+            
+            document.getElementById('result').innerHTML = 
+                '<p style="color: green;">✅ Customer user data stored in localStorage. Role: ' + 
+                customerUser.role + '</p>';
+        }
+        
+        function testAdminLogin() {
+            // Simulate admin user data
+            const adminUser = {
+                _id: "admin123",
+                name: "Admin User", 
+                email: "admin@test.com",
+                role: "admin"
+            };
+            
+            localStorage.setItem('user', JSON.stringify(adminUser));
+            localStorage.setItem('accessToken', 'fake-admin-token');
+            
+            document.getElementById('result').innerHTML = 
+                '<p style="color: blue;">👑 Admin user data stored in localStorage. Role: ' + 
+                adminUser.role + '</p>';
+        }
+        
+        function clearStorage() {
+            localStorage.removeItem('user');
+            localStorage.removeItem('accessToken');
+            localStorage.removeItem('refreshToken');
+            
+            document.getElementById('result').innerHTML = 
+                '<p style="color: orange;">🧹 localStorage cleared</p>';
+        }
+        
+        // Show current user data
+        window.onload = function() {
+            const currentUser = localStorage.getItem('user');
+            if (currentUser) {
+                const user = JSON.parse(currentUser);
+                document.getElementById('result').innerHTML = 
+                    '<p>Current user: ' + user.name + ' (Role: ' + user.role + ')</p>';
+            }
+        };
+    </script>
+</body>
+</html>

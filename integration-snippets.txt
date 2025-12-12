@@ -1,0 +1,14 @@
+// App.jsx route snippets to add:
+
+// Import at top:
+import AdminOrders from "./admin/pages/AdminOrders";
+import AdminOrderDetails from "./admin/pages/AdminOrderDetails";
+
+// Add these routes inside your admin Route section:
+<Route path="/admin/orders" element={<AdminOrders />} />
+<Route path="/admin/orders/:id" element={<AdminOrderDetails />} />
+
+// AdminLayout sidebar snippet to add:
+<Link to="/admin/orders" className="admin-sidebar-link">
+  📦 Orders
+</Link>

@@ -1,0 +1,27 @@
+{{companyName}} - Verify Your Email Address
+
+Hi {{customerName}},
+
+Welcome to {{companyName}}! We're excited to have you join our community of fashion enthusiasts.
+
+To complete your registration and start shopping, please verify your email address by visiting the following link:
+
+{{verificationUrl}}
+
+⏰ IMPORTANT: This verification link expires in {{expiryMinutes}} minutes.
+
+If you didn't create an account with {{companyName}}, please ignore this email or contact our support team.
+
+Once your email is verified, you'll be able to:
+- Browse our latest fashion collections
+- Track your orders and delivery status  
+- Receive exclusive offers and early access to sales
+- Save your favorite items to your wishlist
+
+SECURITY NOTE: This email was sent to {{customerName}} at this email address. If you believe you received this email in error, please contact us immediately at {{supportEmail}}.
+
+Thank you for choosing {{companyName}}!
+
+Need help? Contact us at {{supportEmail}}
+
+This is an automated email. Please do not reply to this message.

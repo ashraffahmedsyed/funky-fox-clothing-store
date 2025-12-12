@@ -1,0 +1,18 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background: #f7f7f7;
+  color: #111;
+}
+
+/* Root should NOT have padding or width limit */
+#root {
+  width: 100%;
+}

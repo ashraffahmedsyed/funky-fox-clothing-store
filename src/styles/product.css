@@ -1,0 +1,51 @@
+.product-details {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+}
+
+.product-left img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.product-right h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.brand {
+  font-size: 18px;
+  color: #666;
+}
+
+.size-options {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0 20px;
+}
+
+.size-btn {
+  padding: 8px 16px;
+  border: 1px solid #000;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.add-cart-btn {
+  padding: 12px 20px;
+  background: #000;
+  color: white;
+  border-radius: 8px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.wishlist-btn {
+  padding: 12px 20px;
+  border: 1px solid #000;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 8px;
+}
